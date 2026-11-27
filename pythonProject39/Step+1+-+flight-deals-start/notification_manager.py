@@ -1,7 +1,7 @@
 from twilio.rest import Client
 
-TWILIO_SID = "ACefb8ff21992d2206910ec4e272392f4f"
-TWILIO_AUTHO_TOKEN = "5ffb34e06f667594e6f9b8e5a1ced594"
+TWILIO_SID = "ACefb8ff21992d2***"
+TWILIO_AUTHO_TOKEN = "5ffb34e06f6***"
 
 class NotificationManager:
    def __init__(self):
@@ -11,7 +11,7 @@ class NotificationManager:
    def send_sms(self, message_body):
        message = self.client.messages.create(
            body="sms_event_notifications",
-           from_="+17372583478",
-           to="+16462885909",
+           from_="111111",
+           to="0000000",
        )
        print(message.body)
